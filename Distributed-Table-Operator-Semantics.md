@@ -1,0 +1,1 @@
+This document will provide semantics for distributed Table operators.
