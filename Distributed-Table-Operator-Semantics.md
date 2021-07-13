@@ -1,6 +1,7 @@
 This document will provide semantics for distributed Table operators.
 
-| Operator  | Semantics |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Operator          | Semantics     |
+| -------------     | ------------- |
+| Difference        | Content Cell  |
+| Union             | Content Cell  |
+| Intersection      | Content Cell  |
